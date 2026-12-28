@@ -99,6 +99,8 @@ Arabic UI supported inside the project.
 
 ## Contact
 
+**Email:** [Dev.station.313@protonmail.com](mailto:Dev.station.313@protonmail.com)
+
 <p>
   <a href="https://dev313station.github.io"><img src="https://img.shields.io/badge/Homepage-dev313station.github.io-d6fb41?logo=githubpages&logoColor=black" alt="Homepage"></a>
   <a href="https://github.com/Dev313station"><img src="https://img.shields.io/badge/GitHub-Dev313station-181717?logo=github&logoColor=white" alt="GitHub"></a>
